@@ -21,7 +21,7 @@ body {
 }
 
 .logo img {
-    height: 100px;
+    height: 80px;
     padding-top: 15px;
 }
 
@@ -40,8 +40,8 @@ body {
 
     z-index: 100;
 
-    background: rgba(241, 237, 237, 0.2);
-    backdrop-filter: blur(8px);
+    background: rgb(241, 237, 237);
+
 }
 
 .menu {
@@ -51,7 +51,7 @@ body {
 }
 
 .menu a {
-    color: rgb(0, 0, 0);
+    color: #0B5ED7;
     text-decoration: none;
     font-weight: 600;
 }
@@ -149,8 +149,8 @@ body {
 }
 
 .hero-content h1 {
-    font-size: 60px;
-    margin-bottom: 20px;
+    font-size: 40px;
+    margin-bottom: 5px;
 }
 
 .hero-content p {
@@ -189,6 +189,11 @@ body {
     transition: .3s;
 }
 
+.about-btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+
 .btn-outline:hover {
     background: #0B5ED7;
     color: white;
@@ -200,11 +205,11 @@ body {
 
 .about {
     padding: 100px 0;
+    text-align: center;
 }
 
 .about .container {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
     gap: 50px;
     align-items: center;
 }
@@ -285,6 +290,75 @@ footer {
     text-align: center;
     padding: 30px;
 }
+
+/* ========================= */
+/* about.html */
+/* ========================= */
+.objetivos {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.objetivos .container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+}
+
+.objetivos-text {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.objetivos p {
+    margin: 20px auto 30px;
+    max-width: 700px;
+    text-align: justify;
+    font-size: 16px;
+}
+
+.objetivos h3 {
+    padding-top: 20px;
+    text-align: left;
+    font-size: 17px;
+    font-weight: bold;
+
+}
+
+.objetivo-card {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #00000017;
+    box-shadow: 10px 10px 25px rgba(0, 0, 0, .1);
+    padding: 30px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.objetivo-card h2 {
+    margin-bottom: 15px;
+    color: #0B5ED7;
+
+}
+
+.objetivo-card h3 {
+    color: #0B5ED7;
+    padding-top: 20px;
+    text-align: left;
+    font-size: 17px;
+    font-weight: bold;
+
+}
+
+.objetivo-card p {
+    margin: 20px auto 30px;
+    max-width: 700px;
+    text-align: justify;
+    font-size: 16px;
+}
+
 
 /* ========================= */
 /* RESPONSIVE */
