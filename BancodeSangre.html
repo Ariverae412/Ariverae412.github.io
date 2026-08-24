@@ -4,15 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Servicios de banco de sangre de HemoFamily: donacion, procesamiento y suministro de hemocomponentes.">
+    <meta name="description"
+        content="Servicios de banco de sangre de HemoFamily: donación, procesamiento y suministro de hemocomponentes.">
     <title>Banco de Sangre | HemoFamily</title>
     <link rel="stylesheet" href="css/style.css">
-    
+
 </head>
 
 <body class="blood-page">
     <header>
-        <nav class="navbar" aria-label="Navegacion principal">
+        <nav class="navbar" aria-label="Navegación principal">
             <div class="logo">
                 <a href="index.html">
                     <img src="img/Logos/LOGO HORIZONTAL.png" alt="HemoFamily">
@@ -21,9 +22,13 @@
             <ul class="menu">
                 <li><a href="about.html">Nosotros</a></li>
                 <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li class="language-switcher" aria-label="Selector de idioma">
+                    <button type="button" data-language="es" aria-pressed="true">ES</button>
+                    <button type="button" data-language="en" aria-pressed="false">EN</button>
+                </li>
             </ul>
-            <div class="hamburger" id="hamburger" aria-label="Abrir menu" role="button" tabindex="0">
+            <div class="hamburger" id="hamburger" aria-label="Abrir menú" role="button" tabindex="0">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -34,7 +39,8 @@
             <div class="blood-hero-content">
                 <span class="blood-kicker">Banco de sangre HemoFamily</span>
                 <h1>Seguridad y cuidado en cada componente.</h1>
-                <p>Brindamos servicios especializados para la atencion de donantes, el procesamiento de sangre y el suministro responsable de hemocomponentes.</p>
+                <p>Brindamos servicios especializados para la atención de donantes, el procesamiento de sangre y el
+                    suministro responsable de hemocomponentes.</p>
                 <a class="blood-button" href="#servicios">Conoce nuestros servicios</a>
             </div>
         </section>
@@ -44,23 +50,57 @@
         <section class="blood-section" id="servicios">
             <div class="blood-section-inner">
                 <div class="blood-section-heading">
-                    <span>Atencion integral</span>
+                    <span>Atención integral</span>
                     <h2>Nuestros servicios</h2>
-                    <p>Un equipo preparado para acompañar cada etapa del proceso transfusional, con enfoque en la calidad, la trazabilidad y el bienestar de las personas.</p>
+                    <p>Un equipo preparado para acompañar cada etapa del proceso transfusional, con enfoque en la
+                        calidad, la trazabilidad y el bienestar de las personas.</p>
                 </div>
 
                 <div class="blood-services">
-                    <article class="blood-service"><h3>Atencion de donantes</h3><p>Orientacion y evaluacion para una donacion segura.</p></article>
-                    <article class="blood-service"><h3>Tipiaje sanguineo</h3><p>Identificacion del grupo sanguineo para una atencion precisa.</p></article>
-                    <article class="blood-service"><h3>Coombs directo e indirecto</h3><p>Estudios inmunohematologicos especializados.</p></article>
-                    <article class="blood-service"><h3>Toma de muestra sanguinea</h3><p>Recoleccion de muestras bajo procedimientos estandarizados.</p></article>
-                    <article class="blood-service"><h3>Sangre total</h3><p>Disponibilidad de unidades para necesidades transfusionales.</p></article>
-                    <article class="blood-service"><h3>Concentrado globular</h3><p>Componentes de globulos rojos preparados para su uso clinico.</p></article>
-                    <article class="blood-service"><h3>Plasma fresco congelado</h3><p>Procesamiento y conservacion bajo condiciones controladas.</p></article>
-                    <article class="blood-service"><h3>Concentrado plaquetario</h3><p>Componentes plaquetarios para requerimientos especificos.</p></article>
-                    <article class="blood-service"><h3>Leucorreduccion de hemocomponentes</h3><p>Preparacion especializada para reducir leucocitos residuales.</p></article>
-                    <article class="blood-service"><h3>Sangria terapeutica</h3><p>Procedimiento indicado y supervisado por personal especializado.</p></article>
-                    <article class="blood-service"><h3>Consulta de hematologia</h3><p>Evaluacion medica especializada en enfermedades de la sangre.</p></article>
+                    <article class="blood-service">
+                        <h3>Atención de donantes</h3>
+                        <p>Orientación y evaluación para una donación segura.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Tipiaje sanguíneo</h3>
+                        <p>Identificación del grupo sanguíneo para una atención precisa.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Coombs directo e indirecto</h3>
+                        <p>Estudios inmunohematológicos especializados.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Toma de muestras sanguíneas</h3>
+                        <p>Recolección de muestras bajo procedimientos estandarizados.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Sangre total</h3>
+                        <p>Disponibilidad de unidades para necesidades transfusionales.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Concentrado globular</h3>
+                        <p>Componentes de glóbulos rojos preparados para su uso clínico.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Plasma fresco congelado</h3>
+                        <p>Procesamiento y conservación bajo condiciones controladas.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Concentrado plaquetario</h3>
+                        <p>Componentes plaquetarios para requerimientos específicos.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Leucorreducción de hemocomponentes</h3>
+                        <p>Preparación especializada para reducir leucocitos residuales.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Sangría terapéutica</h3>
+                        <p>Procedimiento indicado y supervisado por personal especializado.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Consulta de hematología</h3>
+                        <p>Evaluación médica especializada en enfermedades de la sangre.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -69,18 +109,28 @@
             <div class="blood-section-inner blood-home-grid">
                 <div>
                     <div class="blood-section-heading">
-                        <span>Atencion donde la necesitas</span>
+                        <span>Atención donde la necesitas</span>
                         <h2>Servicios a domicilio</h2>
                     </div>
                     <div class="blood-home-note">
-                        <h3>Acompanamiento profesional</h3>
-                        <p>Coordinamos la atencion domiciliaria de acuerdo con las necesidades de cada paciente y las condiciones de seguridad correspondientes.</p>
+                        <h3>Acompañamiento profesional</h3>
+                        <p>Coordinamos la atención domiciliaria de acuerdo con las necesidades de cada paciente y las
+                            condiciones de seguridad correspondientes.</p>
                     </div>
                 </div>
                 <div class="blood-services">
-                    <article class="blood-service"><h3>Extraccion de muestras sanguineas</h3><p>Personal capacitado para la toma de muestras en domicilio.</p></article>
-                    <article class="blood-service"><h3>Transfusiones de hemocomponentes</h3><p>Servicio coordinado con seguimiento y control profesional.</p></article>
-                    <article class="blood-service"><h3>Evaluacion medica especializada</h3><p>Valoracion hematologica con enfoque personalizado.</p></article>
+                    <article class="blood-service">
+                        <h3>Extracción de muestras sanguíneas</h3>
+                        <p>Personal capacitado para la toma de muestras en el domicilio.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Transfusiones de hemocomponentes</h3>
+                        <p>Servicio coordinado con seguimiento y control profesional.</p>
+                    </article>
+                    <article class="blood-service">
+                        <h3>Evaluación médica especializada</h3>
+                        <p>Valoración hematológica con enfoque personalizado.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -89,16 +139,40 @@
             <div class="blood-section-inner">
                 <div class="blood-section-heading">
                     <span>De principio a fin</span>
-                    <h2>Como funciona</h2>
-                    <p>Cada unidad sigue un proceso organizado para proteger al donante y ofrecer componentes confiables a los pacientes.</p>
+                    <h2>Cómo funciona</h2>
+                    <p>Cada unidad sigue un proceso organizado para proteger al donante y ofrecer componentes confiables
+                        a los pacientes.</p>
                 </div>
                 <ol class="blood-steps">
-                    <li class="blood-step"><h3>Seleccion del donante</h3><p>Realizamos una evaluacion clinica y aplicamos criterios establecidos para asegurar una donacion segura.</p></li>
-                    <li class="blood-step"><h3>Donacion de sangre</h3><p>Recolectamos la sangre mediante procedimientos estandarizados y en condiciones controladas.</p></li>
-                    <li class="blood-step"><h3>Procesamiento</h3><p>Procesamos cada unidad para obtener globulos rojos, plasma y plaquetas segun la necesidad.</p></li>
-                    <li class="blood-step"><h3>Analisis y control de calidad</h3><p>Realizamos los estudios y controles establecidos antes de autorizar su utilizacion.</p></li>
-                    <li class="blood-step"><h3>Almacenamiento</h3><p>Conservamos los componentes a temperaturas controladas y de acuerdo con sus requerimientos.</p></li>
-                    <li class="blood-step"><h3>Distribucion y suministro</h3><p>Suministramos los componentes manteniendo la cadena de frio, la trazabilidad y la seguridad.</p></li>
+                    <li class="blood-step">
+                        <h3>Selección del donante</h3>
+                        <p>Realizamos una evaluación clínica y aplicamos criterios establecidos para asegurar una
+                            donación segura.</p>
+                    </li>
+                    <li class="blood-step">
+                        <h3>Donación de sangre</h3>
+                        <p>Recolectamos la sangre mediante procedimientos estandarizados y en condiciones controladas.
+                        </p>
+                    </li>
+                    <li class="blood-step">
+                        <h3>Procesamiento</h3>
+                        <p>Procesamos cada unidad para obtener glóbulos rojos, plasma y plaquetas según la necesidad.
+                        </p>
+                    </li>
+                    <li class="blood-step">
+                        <h3>Análisis y control de calidad</h3>
+                        <p>Realizamos los estudios y controles establecidos antes de autorizar su utilización.</p>
+                    </li>
+                    <li class="blood-step">
+                        <h3>Almacenamiento</h3>
+                        <p>Conservamos los componentes a temperaturas controladas y de acuerdo con sus requerimientos.
+                        </p>
+                    </li>
+                    <li class="blood-step">
+                        <h3>Distribución y suministro</h3>
+                        <p>Suministramos los componentes manteniendo la cadena de frío, la trazabilidad y la seguridad.
+                        </p>
+                    </li>
                 </ol>
             </div>
         </section>
@@ -110,7 +184,7 @@
                 <h2>Estamos para orientarte.</h2>
                 <p>Coordina una consulta o conoce la disponibilidad de nuestros servicios.</p>
             </div>
-            <a class="blood-button" href="index.html#contact">Contactanos</a>
+            <a class="blood-button" href="contact.html">Contactanos</a>
         </div>
     </section>
 
@@ -132,7 +206,7 @@
             });
         });
     </script>
+    <script src="js/i18n.js"></script>
 </body>
 
 </html>
-

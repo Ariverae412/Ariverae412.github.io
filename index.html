@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HemoFamily Template</title>
+    <title>HemoFamily</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -24,7 +24,11 @@
             <ul class="menu">
                 <li><a href="about.html">Nosotros</a></li>
                 <li><a href="#services">Servicios</a></li>
-                <li><a href="">Contacto</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li class="language-switcher" aria-label="Selector de idioma">
+                    <button type="button" data-language="es" aria-pressed="true">ES</button>
+                    <button type="button" data-language="en" aria-pressed="false">EN</button>
+                </li>
             </ul>
 
             <div class="hamburger" id="hamburger">
@@ -52,7 +56,7 @@
         </div>
 
         <div class="mobile-hero-image" aria-hidden="true">
-            <img src="img/mobileImg.jpg" alt="">
+            <img src="img/mobile.png" alt="Imagen móvil del hero">
         </div>
 
         <div class="slider-controls" aria-label="Controles del slider">
@@ -72,7 +76,7 @@
 
             <div class="about-text">
 
-                <h2>¿Quiénes Somos?</h2>
+                <h2>¿Quiénes somos?</h2>
 
                 <p>
                     Somos una unidad que se dedica a explorar los mecanismos biológicos subyacentes a diversas
@@ -81,7 +85,7 @@
                 </p>
 
                 <div class="about-btn">
-                    <a href="about.html" class="btn-outline">Saber Más</a>
+                    <a href="about.html" class="btn-outline">Saber más</a>
                 </div>
 
             </div>
@@ -109,7 +113,7 @@
                 <a href="un3373.html">
                     <img src="img\Logos\UN3373.png" alt="Suministro de Muestras biológicas Categoría B">
 
-                    <h3>Suministro de Muestras biológicas Categoría B <br>UN3373</br></h3>
+                    <h3>Suministro de muestras biológicas, categoría B<br>UN3373</h3>
 
                 </a>
 
@@ -130,9 +134,9 @@
 
     <section class="cta" id="contact">
 
-        <h2>Construyamos tu Próximo Proyecto</h2>
+        <h2>Construyamos tu próximo proyecto</h2>
 
-        <a href="#" class="btn">
+        <a href="contact.html" class="btn">
             Contáctanos
         </a>
 
@@ -143,7 +147,7 @@
         <div class="container">
 
             <p>
-                © 2026 HemoFamily. All rights reserved.
+                © 2026 HemoFamily. Todos los derechos reservados.
             </p>
 
         </div>
@@ -151,6 +155,7 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
 </body>
 
 </html>

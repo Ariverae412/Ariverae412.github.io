@@ -20,7 +20,11 @@
             <ul class="menu">
                 <li><a href="about.html">Nosotros</a></li>
                 <li><a href="#servicio">Servicio</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li class="language-switcher" aria-label="Selector de idioma">
+                    <button type="button" data-language="es" aria-pressed="true">ES</button>
+                    <button type="button" data-language="en" aria-pressed="false">EN</button>
+                </li>
             </ul>
             <div class="hamburger" id="hamburger" aria-label="Abrir menú" role="button" tabindex="0">
                 <span></span>
@@ -90,7 +94,7 @@
                     <h3>¿Quieres conocer más?</h3>
                     <p>Coordina una valoración para conversar sobre el procedimiento, sus etapas y la atención
                         disponible.</p>
-                    <a class="plasma-text-link" href="#contacto">Solicitar orientación <span
+                    <a class="plasma-text-link" href="contact.html">Solicitar orientación <span
                             aria-hidden="true">→</span></a>
                 </aside>
             </div>
@@ -120,7 +124,7 @@
                 <h2>Conversemos sobre tu atención.</h2>
                 <p>Estamos disponibles para orientarte y coordinar una valoración.</p>
             </div>
-            <a class="plasma-button" href="index.html#contact">Contactar a HemoFamily</a>
+            <a class="plasma-button" href="contact.html">Contactar a HemoFamily</a>
         </div>
     </section>
 
@@ -132,6 +136,7 @@
         hamburger.addEventListener('click', () => menu.classList.toggle('active'));
         document.querySelectorAll('.menu a').forEach(link => link.addEventListener('click', () => menu.classList.remove('active')));
     </script>
+    <script src="js/i18n.js"></script>
 </body>
 
 </html>

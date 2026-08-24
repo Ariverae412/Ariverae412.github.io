@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Servicio de Muestras Biológicas UN3373 | HemoFamily</title>
     <link rel="stylesheet" href="css/style.css">
-    
+
 </head>
 
 <body class="sample-page">
@@ -16,7 +16,11 @@
             <ul class="menu">
                 <li><a href="about.html">Nosotros</a></li>
                 <li><a href="#servicio">Servicio</a></li>
-                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="contact.html">Contacto</a></li>
+                <li class="language-switcher" aria-label="Selector de idioma">
+                    <button type="button" data-language="es" aria-pressed="true">ES</button>
+                    <button type="button" data-language="en" aria-pressed="false">EN</button>
+                </li>
             </ul>
             <div class="hamburger" id="hamburger" aria-label="Abrir menú" role="button" tabindex="0">
                 <span></span><span></span><span></span>
@@ -116,7 +120,7 @@
                     <h2>¿Necesitas coordinar una muestra?</h2>
                     <p>Obtén un presupuesto o agenda una recolección.</p>
                 </div>
-                <a class="sample-button" href="index.html#contact">Solicitar información</a>
+                <a class="sample-button" href="contact.html">Solicitar información</a>
             </div>
         </section>
     </main>
@@ -129,6 +133,7 @@
         hamburger.addEventListener('click', () => menu.classList.toggle('active'));
         document.querySelectorAll('.menu a').forEach(link => link.addEventListener('click', () => menu.classList.remove('active')));
     </script>
+    <script src="js/i18n.js"></script>
 </body>
 
 </html>
