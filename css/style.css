@@ -467,6 +467,10 @@ footer {
     text-transform: uppercase;
 }
 
+.contact-label {
+    color: var(--action);
+}
+
 .contact-hero h1 {
     max-width: 780px;
     margin-bottom: 20px;
