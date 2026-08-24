@@ -46,12 +46,8 @@ hamburger?.addEventListener("click", () => {
     menu?.classList.toggle("active");
 });
 
-document.querySelectorAll(".menu a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
+document.querySelectorAll(".menu a, .menu button").forEach(menuItem => {
+    menuItem.addEventListener("click", () => {
         menu?.classList.remove("active");
-
     });
-
 });
